@@ -1,0 +1,152 @@
+[
+  {
+    "id": "US202400001A1",
+    "title": "Wearable device for continuous glucose monitoring using optical sensing",
+    "abstract": "Systems and methods for estimating blood glucose concentration using a wearable optical sensor array. Signal denoising and calibration are performed with a machine learning model trained on physiological features. The device streams glucose estimates to a companion application for trend analysis."
+  },
+  {
+    "id": "US202400002A1",
+    "title": "AI triage engine for chest X-ray prioritization",
+    "abstract": "A diagnostic triage platform processes chest X-ray images to predict acute findings and assign urgency scores. The model compares current scans with historical images to identify progression patterns. Cases above a configurable threshold are routed to radiologists with explanatory heatmaps."
+  },
+  {
+    "id": "US202400003A1",
+    "title": "Adaptive insulin delivery pen with predictive dosing",
+    "abstract": "An insulin delivery pen computes dose adjustments from continuous glucose readings, meal estimates, and user activity. Predictive control models estimate near-term glycemic trajectory before injection. Safety constraints prevent over-correction and log all dose decisions."
+  },
+  {
+    "id": "US202400004A1",
+    "title": "Autonomous drone crop disease detection and treatment recommendation",
+    "abstract": "A drone imaging system captures multispectral crop imagery and detects disease signatures with computer vision. The platform geotags affected regions and predicts severity using agronomic models. A recommendation module proposes pesticide type and application timing."
+  },
+  {
+    "id": "US202400005A1",
+    "title": "Robotic warehouse picking using vision-guided grasp planning",
+    "abstract": "A warehouse robot identifies target items from shelf images and plans grasps using depth and segmentation models. Motion planning adapts to clutter and dynamic occlusion in real time. The system measures successful pick confidence and retries with alternate grasp strategies."
+  },
+  {
+    "id": "US202400006A1",
+    "title": "Cybersecurity anomaly detection through cross-log sequence modeling",
+    "abstract": "A threat detection method encodes events from network, endpoint, and identity logs into temporal sequences. A transformer-based model identifies deviations from baseline operational behavior. Alerts include attack-path hypotheses and affected assets for rapid triage."
+  },
+  {
+    "id": "US202400007A1",
+    "title": "AI-assisted contract clause risk extraction",
+    "abstract": "A natural language processing system parses enterprise contracts to identify risky clauses and missing obligations. Clause embeddings are compared with approved legal templates to compute deviation scores. The system generates suggested edits and confidence-ranked risk tags."
+  },
+  {
+    "id": "US202400008A1",
+    "title": "Battery pack thermal management with predictive balancing",
+    "abstract": "An energy storage controller predicts cell temperature rise under upcoming load profiles. Cooling paths and charge balancing are dynamically adjusted to reduce thermal hotspots. The method extends battery life while maintaining safety during high-power cycles."
+  },
+  {
+    "id": "US202400009A1",
+    "title": "Smart home energy optimization using appliance-level forecasting",
+    "abstract": "An IoT energy management platform estimates household demand from appliance telemetry and occupancy patterns. A scheduling optimizer shifts flexible loads to low-tariff periods without violating comfort constraints. The system issues recommendations and optional automated control actions."
+  },
+  {
+    "id": "US202400010A1",
+    "title": "Vehicle lane detection with multi-camera fusion",
+    "abstract": "An advanced driver assistance module fuses front and side camera streams to detect lane boundaries under poor visibility. Temporal filtering stabilizes lane hypotheses through shadows and partial occlusion. Confidence-weighted outputs are sent to steering and warning systems."
+  },
+  {
+    "id": "US202400011A1",
+    "title": "Augmented reality guidance for minimally invasive surgery",
+    "abstract": "A surgical guidance system overlays patient-specific anatomical landmarks onto endoscopic video feeds. Registration between pre-operative scans and live imagery is continuously corrected by markerless tracking. The interface highlights critical structures and safe instrument trajectories."
+  },
+  {
+    "id": "US202400012A1",
+    "title": "Low-resource neural translation using adaptive token routing",
+    "abstract": "A translation architecture improves low-resource language pairs by routing token representations to language-specialized experts. The system uses shared semantic anchors to retain meaning across scarce parallel corpora. Inference optimizations enable deployment on edge-class hardware."
+  },
+  {
+    "id": "US202400013A1",
+    "title": "Voice-based clinical note generation from physician-patient dialogue",
+    "abstract": "A speech and language system converts multi-speaker clinical conversation into structured SOAP notes. Medical entity extraction maps findings to standardized terminology. A review layer flags uncertain sections for physician confirmation before electronic record insertion."
+  },
+  {
+    "id": "US202400014A1",
+    "title": "Personalized education tutor with mastery-aware lesson sequencing",
+    "abstract": "An educational platform models learner mastery at the concept level from assessment interactions. The tutor generates explanations and practice plans tailored to weak prerequisite skills. Reinforcement policies optimize lesson order to improve retention over time."
+  },
+  {
+    "id": "US202400015A1",
+    "title": "Financial transaction fraud detection with graph neural scoring",
+    "abstract": "A fraud engine constructs dynamic graphs connecting accounts, devices, merchants, and behavioral signals. A graph neural model estimates fraud propensity for each transaction within milliseconds. Explainability traces identify suspicious relationship patterns for analyst review."
+  },
+  {
+    "id": "US202400016A1",
+    "title": "Computer vision quality inspection for manufacturing lines",
+    "abstract": "A factory inspection system captures high-speed imagery of parts moving on production conveyors. Defect segmentation models detect scratches, misalignment, and surface anomalies at sub-millimeter scale. The platform triggers reject actuators and logs defect class statistics."
+  },
+  {
+    "id": "US202400017A1",
+    "title": "Sensor fusion stack for urban autonomous vehicle navigation",
+    "abstract": "A navigation stack fuses lidar, radar, GNSS, and camera observations for robust localization in dense urban areas. Bayesian filtering estimates object trajectories and drivable space boundaries. Safety monitors detect sensor degradation and degrade planning behavior gracefully."
+  },
+  {
+    "id": "US202400018A1",
+    "title": "Predictive maintenance for industrial pumps and motors",
+    "abstract": "An industrial monitoring system ingests vibration, acoustic, and current signatures from rotating equipment. Time-series models predict failure probability and remaining useful life under variable workloads. Maintenance alerts prioritize assets by risk and production impact."
+  },
+  {
+    "id": "US202400019A1",
+    "title": "IoT water leak detection with adaptive pressure profiling",
+    "abstract": "A water infrastructure platform uses distributed pressure and flow sensors to identify leak events in near real time. Adaptive baselines account for seasonal demand and building occupancy changes. The system localizes likely leak zones and issues mitigation recommendations."
+  },
+  {
+    "id": "US202400020A1",
+    "title": "AI molecule screening for early-stage drug discovery",
+    "abstract": "A computational drug discovery method ranks candidate molecules using binding affinity prediction and toxicity screening. Multi-objective optimization balances efficacy, safety, and manufacturability constraints. The workflow proposes high-priority compounds for wet-lab validation."
+  },
+  {
+    "id": "US202400021A1",
+    "title": "Smart wearable fall detection with contextual activity modeling",
+    "abstract": "A wearable safety device combines accelerometer, gyroscope, and barometric data to detect fall events. Contextual activity models reduce false alarms from benign rapid movements. Verified fall alerts are transmitted with location and severity metadata."
+  },
+  {
+    "id": "US202400022A1",
+    "title": "Automated resume screening using skill-semantic matching",
+    "abstract": "A recruitment platform extracts competencies from job descriptions and candidate resumes using language models. Skill embeddings are matched with role requirements while accounting for equivalent terminology. The system ranks applicants and provides transparent relevance factors."
+  },
+  {
+    "id": "US202400023A1",
+    "title": "Edge AI camera event detection for warehouse operations",
+    "abstract": "An edge vision appliance detects operational events such as pallet drops, lane obstructions, and unauthorized zone entry. Compressed models run on-device to minimize latency and bandwidth use. Event clips and metadata are synchronized to a central dashboard for investigation."
+  },
+  {
+    "id": "US202400024A1",
+    "title": "Natural language interface for analytical database querying",
+    "abstract": "A language interface converts user questions into executable analytical queries with schema-aware planning. Query synthesis includes validation against access policies and cost constraints. Generated results are returned with natural language explanations and confidence indicators."
+  },
+  {
+    "id": "US202400025A1",
+    "title": "Federated learning orchestration for multi-hospital medical models",
+    "abstract": "A federated training framework coordinates model updates across healthcare institutions without centralizing patient data. Differential privacy and secure aggregation protect sensitive information during gradient exchange. Performance monitoring detects data drift and site-level bias."
+  },
+  {
+    "id": "US202400026A1",
+    "title": "AI-powered prior-art ranking for patent search workflows",
+    "abstract": "A patent intelligence engine semantically indexes claim text, abstracts, and citations to improve prior-art retrieval. Query expansion identifies related terminology across technical domains. Results are ranked by novelty overlap signals and evidence traceability."
+  },
+  {
+    "id": "US202400027A1",
+    "title": "Robotic surgical tool tracking in endoscopic video",
+    "abstract": "A surgical vision module tracks instrument tips and tool state across endoscopic frames under occlusion. Temporal association models maintain identity continuity during rapid movements. The system provides trajectory analytics and procedure phase context."
+  },
+  {
+    "id": "US202400028A1",
+    "title": "Smart irrigation controller with soil and weather prediction",
+    "abstract": "An agriculture control system predicts irrigation demand from soil moisture sensors, crop stage, and weather forecasts. Optimization logic schedules watering to reduce runoff and preserve yield quality. Remote policies adapt thresholds by field zone and water availability."
+  },
+  {
+    "id": "US202400029A1",
+    "title": "Renewable energy generation forecasting for grid balancing",
+    "abstract": "A forecasting system predicts short-term solar and wind output using satellite imagery and localized weather models. Probabilistic forecasts drive reserve scheduling and grid stabilization actions. Uncertainty-aware outputs reduce curtailment and balancing penalties."
+  },
+  {
+    "id": "US202400030A1",
+    "title": "Privacy-preserving biometric authentication with on-device templates",
+    "abstract": "An authentication framework stores encrypted biometric templates exclusively on user devices. Matching is performed locally with liveness checks and challenge-response verification. Federated risk signals allow account protection without sharing raw biometric data."
+  }
+]
