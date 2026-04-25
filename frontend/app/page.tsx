@@ -26,6 +26,7 @@ type AnalyzeResult = {
     title: string;
     abstract: string;
     score: number;
+    source_url: string;
   }[];
   analysis: {
     summary: string;
@@ -34,6 +35,18 @@ type AnalyzeResult = {
     risk: string;
     confidence: number;
     citations: { patent_id: string; reason: string }[];
+    element_comparison: {
+      element: string;
+      matched_patent_id: string;
+      overlap: string;
+      reason: string;
+    }[];
+    evidence: {
+      patent_id: string;
+      matched_terms: string[];
+      overlap: string;
+      reason: string;
+    }[];
   };
 };
 
@@ -99,6 +112,9 @@ export default function Home() {
         </section>
 
         <section className="glass-panel p-5">
+          <div className="inline-flex items-center rounded-full border border-emerald-400/40 bg-emerald-500/10 px-3 py-1 text-xs text-emerald-200">
+            Local fallback mode · No paid API key required
+          </div>
           <p className="label">Describe your invention</p>
           <textarea
             className="mt-3 min-h-36 w-full rounded-xl border border-border bg-[#0f1420] p-3 text-sm text-slate-100 outline-none ring-cyan-400/40 transition focus:ring"

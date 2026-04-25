@@ -96,7 +96,7 @@ async def analyze(request: AnalyzeRequest) -> Dict[str, Any]:
     try:
         query = query_agent(invention)
         patents = retrieval_agent(query, top_k=5)
-        reasoning = reasoning_agent(invention, patents)
+        reasoning = reasoning_agent(invention, patents, query=query)
         verdict = verdict_agent(reasoning, patents)
     except HTTPException:
         raise

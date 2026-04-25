@@ -8,6 +8,7 @@ type Patent = {
   title: string;
   abstract: string;
   score: number;
+  source_url?: string;
 };
 
 type Props = {
@@ -39,6 +40,14 @@ export default function PatentCard({ patent, citationReason }: Props) {
             <p className="text-xs font-mono uppercase tracking-wider">Patent Abstract</p>
           </div>
           <p className="text-sm text-slate-200">{patent.abstract}</p>
+          <a
+            href={patent.source_url || `https://patents.google.com/patent/${patent.id}`}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-3 inline-flex text-sm text-cyan-300 transition hover:text-cyan-200"
+          >
+            View source
+          </a>
           {citationReason ? (
             <div className="mt-3 rounded-lg border border-indigo-400/30 bg-indigo-500/10 p-2">
               <p className="text-xs font-mono uppercase text-indigo-200">Citation reason</p>

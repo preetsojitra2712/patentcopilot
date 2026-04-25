@@ -59,12 +59,14 @@ def retrieval_agent(query: Dict, top_k: int = 5) -> List[Dict]:
         patent = metadata[idx]
         normalized_score = float((float(score) + 1.0) / 2.0)
         normalized_score = max(0.0, min(1.0, normalized_score))
+        source_url = patent.get("source_url") or f"https://patents.google.com/patent/{patent['id']}"
         results.append(
             {
                 "id": patent["id"],
                 "title": patent["title"],
                 "abstract": patent["abstract"],
                 "score": round(normalized_score, 4),
+                "source_url": source_url,
             }
         )
     return results

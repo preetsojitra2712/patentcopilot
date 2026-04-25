@@ -21,6 +21,8 @@ PatentCopilot lets a user enter an invention description and returns:
 - Citations
 - Simulated agent steps
 
+The analysis is demo-level novelty similarity risk, grounded in source-backed local patent records built from realistic mock patent abstracts.
+
 ## Why This Project Exists
 
 PatentCopilot was built as a one day MVP to demonstrate how an agentic patent workflow can be simulated without building real multi agent infrastructure.
@@ -65,6 +67,22 @@ LLM:
 Optional OpenAI structured prompting.  
 If no API key exists, app uses deterministic local fallback logic.
 
+## Architecture Diagram
+
+```text
+User Input
+   ↓
+Query Agent
+   ↓
+FAISS Retrieval
+   ↓
+Reasoning Agent
+   ↓
+Verdict Agent
+   ↓
+Citations + Risk Score + Similar Patents
+```
+
 ## End to End Flow
 
 1. User submits invention
@@ -87,7 +105,11 @@ If no API key exists, app uses deterministic local fallback logic.
 - Confidence score
 - Citation backed reasoning
 - Expandable patent cards
-- Works without API key
+- Clickable patent source links
+- Claim style element comparison
+- Evidence table with matched terms
+- Local fallback badge
+- Works fully without paid API keys
 - Optional OpenAI enhancement
 
 ## Project Structure
@@ -213,6 +235,9 @@ The app should show:
 - Similarities
 - Differences
 - Citations
+- Claim style element comparison
+- Evidence table with matched terms
+- Clickable patent source links
 
 ## API Endpoints
 
@@ -247,14 +272,24 @@ Response shape:
     "search_query": ""
   },
   "agent_steps": [],
-  "similar_patents": [],
+  "similar_patents": [
+    {
+      "id": "",
+      "title": "",
+      "abstract": "",
+      "score": 0.0,
+      "source_url": ""
+    }
+  ],
   "analysis": {
     "summary": "",
     "similarities": [],
     "differences": [],
-    "risk": "Low",
-    "confidence": 0.0,
-    "citations": []
+    "risk": "Medium",
+    "confidence": 0.82,
+    "citations": [],
+    "element_comparison": [],
+    "evidence": []
   }
 }
 ```
@@ -333,16 +368,16 @@ Before pushing, make sure `.env`, `.env.local`, `venv`, `node_modules`, and `.ne
 
 ## Future Improvements
 
-- Real patent data ingestion
-- USPTO or Google Patents integration
-- Claim level comparison
-- Better citation grounding
-- Authentication
-- Saved reports
-- PDF export
-- Team workspace
-- More advanced legal workflow support
+- Real USPTO or Google Patents data ingestion
+- Larger vector index
+- Claim level parsing
+- Real invalidity search workflows
+- Report export as PDF
+- Saved research sessions
+- Retrieval evaluation benchmark
 - Human expert review loop
+- Enterprise security features
+- SOC 2 readiness, audit logs, access control, and data residency
 
 ## License
 

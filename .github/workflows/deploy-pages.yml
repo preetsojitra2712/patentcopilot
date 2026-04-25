@@ -36,7 +36,7 @@ jobs:
 
       - name: Build static export
         env:
-          NEXT_PUBLIC_API_URL: https://silly-flies-laugh.loca.lt
+          NEXT_PUBLIC_API_URL: https://huge-pumas-smoke.loca.lt
         run: npm run build
 
       - name: Upload Pages artifact
