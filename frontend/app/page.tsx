@@ -79,7 +79,10 @@ export default function Home() {
     try {
       const response = await fetch(`${apiUrl}/analyze`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          "bypass-tunnel-reminder": "patentcopilot",
+        },
         body: JSON.stringify({ invention: trimmed }),
       });
 
