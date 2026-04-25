@@ -81,7 +81,7 @@ export default function Home() {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "bypass-tunnel-reminder": "patentcopilot",
+          "abypass-tunnel-reminder": "patentcopilot",
         },
         body: JSON.stringify({ invention: trimmed }),
       });
